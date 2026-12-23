@@ -15,6 +15,8 @@
   <a href="https://directory.aloha.social/">Server directory</a>
 </p>
 
+![Aloha Social across different devices](https://github.com/AlohaSocial/social/blob/main/img/mockup.png)
+
 The Aloha Social project releases Beta 1 of its server and of every one of its apps. The final release, Aloha Social 1.0, follows in January 2027.
 
 Aloha Social is a social network built around digital well-being. It is designed to amplify good, fun content instead of the outrage other networks feed on. Text posts, photos, Shorts and video channels live together in one carefully designed app. And it connects to the whole open social web without asking anyone to understand how federation works.
